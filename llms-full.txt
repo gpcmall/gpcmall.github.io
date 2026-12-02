@@ -3316,8 +3316,8 @@
 - SF-0110: Head Harness Assembly 7581 — Pack: 20 pcs per pack Compatible with 7500 Series
 - SF-0111: Head Harness Assembly 7702K Medium — Pack: 10 pcs per pack Compatible with 7700 Series Quarter Turn
 - SF-0112: Head Harness Assembly 7772K Medium — Pack: 10 pcs per pack Compatible with 7744 7744C Filter Cool Flow System
-- SF-0273: Head Harness Mask
-- SF-0274: Head Harness Mask
+- SF-0273: 3M 7502 Half Facepiece Reusable Respirator, Head Harness (Medium)
+- SF-0274: 3M 6800 Full Facepiece Reusable Respirator, Head Harness (Medium)
 - SF-0305: Heating Vest — Color: Beige / Black Size: M / L / XL / 2XL Battery Powered Heating System
 - SF-0270: Heating Work Gloves with Pocket for Battery IMW19977 — Size: 3M Insulator Color: Black M / L Reflective Battery Powered 3-level Heating 1700mAh
 - SF-0081: Heavy-Duty Synthetic Leather Work Gloves — S / M / L Size
