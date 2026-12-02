@@ -3825,7 +3825,7 @@
 - SF-0820: Vehicle ABC Dry Chemical Fire Extinguisher 0.7 kg with Mounting Strap — ABC dry chemical powder fire extinguisher for vehicles 0.7 kg White body Includes mounting strap Korean type approval BEVS 16673
 - SF-0821: Class 9 Lithium Battery Hazard Label, 100 × 100 mm (200 Pack) — Class 9 lithium battery hazard label (miscellaneous dangerous goods) for packages and containers Size: 100 × 100 mm diamond Waterproof synthetic (Yupo) paper, not regular paper Self-adhesive Sold in p
 
-## IT & Electronics (343 items)
+## IT & Electronics (344 items)
 
 - IT-0938: Conference Room Multi-TV Installation (HDMI Splitter) — Wall-mounted TVs for conference rooms, briefing rooms and ops centers One PC feeds every screen through an HDMI splitter, so the room sees the same slide from any seat Supply of TVs (75-inch shown), w
 - IT-0001: LG 65" 4K UHD Digital Signage Display 65UH5N-M — 65" UHD 4K (3840 × 2160) IPS panel Brightness 500 nit Contrast 1,100:1 (dynamic 1,000,000:1) Viewing angle 178° × 178° Haze 28% 24/7 operation, 50,000-hour lifetime Inputs: HDMI × 3 (4K 60Hz, HDCP 2.2
@@ -4170,6 +4170,7 @@
 - IT-0946: N-SAN Heavy-Duty Ceiling TV Mount PC-90C, 90"–105" — Ceiling TV mount for very large displays Fits 90"–105" screens Max load 120 kg VESA up to 1000 × 800 mm Tilt set at installation: 0°, 15°, 30° or 45° (separate holes per angle so heavy displays do not
 - IT-0947: N-SAN Extra-Large Mobile TV Stand FS-80, 40"–100" — Extra-large mobile TV stand for signage and large displays Fits 40"–100" screens TV load capacity 100 kg; shelf 15 kg VESA 200×200 up to 800×600 mm Mount height (to VESA center) 1,085 / 1,215 / 1,345 
 - IT-0948: N-SAN Easel TV Stand with Shelf EL-01, 43"–65" — Tripod easel-style TV stand with round shelf, a modern look for lobbies, offices and lounges Fits 43"–65" (109–165 cm) TVs, Samsung and LG compatible VESA 200×200 up to 400×400 mm Load: TV 25 kg, shel
+- IT-0949: N-SAN Mobile Monitoring TV Stand PMS-TE, up to 65" — Low mobile monitoring stand for conference rooms, briefing rooms and stages (confidence monitor) Fits TVs up to 65" (165 cm) Max load 40 kg VESA up to 600 × 400 mm Tilts up to +45° for a clear view fr
 
 ## Industrial & Tools (264 items)
 
