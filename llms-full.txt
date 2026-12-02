@@ -4177,7 +4177,7 @@
 - IT-0951: N-SAN Mobile Stand for 110" Interactive Whiteboard ES-110 — Extra-large mobile stand for interactive whiteboards and signage, made for 110" displays such as the Samsung 110UM5J Max load 130 kg VESA up to 1500 × 800 mm TV center height 1,450 mm Built-in 69 cm s
 - IT-0952: N-SAN Mantis Pro Dual Monitor Arm MTS-32 — Dual monitor arm (Mantis Pro arm), gas-spring, clamps to the desk Holds two 15"–32" (38–81 cm) monitors, 2–9 kg each VESA 75×75 / 100×100 mm Tilt +60° to −60° Swivel ±90° at the VESA head; arm joints 
 
-## Industrial & Tools (265 items)
+## Industrial & Tools (267 items)
 
 - MH-0027: Custom Container Office (20 ft Modular Building) — Steel container converted into an office, guard booth, break room or storage room Shown: about 6.1 m L x 3.0 m W x 2.6 m H (20 ft) Insulated walls and ceiling included, with interior finish, flooring 
 - MH-0025: Steel Mezzanine with Stairs & Guardrails (Custom) — Freestanding steel mezzanine that adds a second storage level in warehouses, mail rooms and hangars Steel deck, stairs and guardrails, powder-coated in your color Floor load around 500 kg/m² (about 10
@@ -4444,6 +4444,8 @@
 - VH-0093: SUNVOLT Standard 5-Passenger Electric Utility Cart with Cargo Box — 5-passenger electric utility cart with rear aluminum cargo box Two forward-facing bench rows with seat belts Cargo box 1,000 × 1,000 mm (stainless or steel frame; premium aluminum box optional) Overal
 - VH-0094: Heavy-Duty Folding Platform Hand Cart, 900 × 600 mm — Extra-large folding platform hand cart Deck 900 × 600 mm Low-noise casters Folding design for storage Color: black
 - VH-0095: GS Caltex Kixx DELO 1000 Marine Oil SAE 40, Drum — Diesel engine oil for marine and stationary (land-based) diesel engines SAE 40 TBN 12 Supplied in a steel drum Made in Korea by GS Caltex
+- TL-0321: KOREEL Auto-Rewind Air Hose Reel, RA-N Series — Spring-driven auto-rewind air hose reel for auto repair shops, industrial sites and training workshops Lightweight frame, flexible hose, easy wall or ceiling mounting (install within 2 m height) PU ho
+- TL-0322: KOREEL Stainless Steel Auto-Rewind Air Hose Reel, RA-N-SUS Series — Stainless steel spring-driven auto-rewind air hose reel with excellent corrosion, heat and chemical resistance For steel mills, power plants, food plants, industrial sites, auto repair shops and vehic
 
 ## Industrial Furniture (787 items)
 
