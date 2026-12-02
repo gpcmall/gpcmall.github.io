@@ -118,7 +118,7 @@
 - CP-2437: Artificial Rosemary Planter (Outdoor) — Outdoor planter box filled with artificial rosemary and mixed foliage Made to order: plants, height and planter size customized to the space No watering or upkeep Design, delivery and installation ava
 - CP-2438: Artificial Arborvitae Planter — Wood planter box with artificial arborvitae (thuja) trees Made to order: plants, height and planter size customized to the space No watering or upkeep Design, delivery and installation available
 
-## GSA Furniture (1619 items)
+## GSA Furniture (1620 items)
 
 - FN-0001: Vega Executive Desk DVD-2010 — 2000x1000x720 mm (WxDxH); Movable leg
 - FN-0002: Vega Executive Side Desk DVR-125 — 1200x500x720 mm (WxDxH)
@@ -1739,6 +1739,7 @@
 - FN-1876: Console Desk with Monitor Partition, DSE Series — Variant of the DSA, one of the most popular models Lower rear top with partition that hides monitor stands Size: 600 / 1,200 / 1,800 (W) × 1,000 (D) × 770 (H) mm Custom sizes and options available Mad
 - FN-1877: Standard Control Room Console Desk, DSA Series — Din System's flagship and most popular console desk Size: 600 / 1,200 / 1,800 (W) × 1,000 (D) × 770 (H) mm Custom sizes and options available Made in Korea by Din System, a maker of custom consoles fo
 - FN-1878: Economy Steel Console Desk, PST Series — Entry-level standardized steel console with basic features Size: 600 / 1,200 / 1,800 (W) × 1,000 (D) × 770 (H) mm Sizes and options cannot be changed on this model Steel console body Made in Korea by 
+- FN-1879: N-SAN Mobile Height-Adjustable Laptop Table SW-A02 — Mobile sit-stand laptop side table on casters Top 700 × 520 mm Load 8 kg Gas-spring height adjustment 750–1,050 mm with easy lever Long slot holds a phone or tablet with a cable pass-through Round cup
 
 ## Office Supplies (1083 items)
 
