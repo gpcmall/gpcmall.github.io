@@ -3825,7 +3825,7 @@
 - SF-0820: Vehicle ABC Dry Chemical Fire Extinguisher 0.7 kg with Mounting Strap — ABC dry chemical powder fire extinguisher for vehicles 0.7 kg White body Includes mounting strap Korean type approval BEVS 16673
 - SF-0821: Class 9 Lithium Battery Hazard Label, 100 × 100 mm (200 Pack) — Class 9 lithium battery hazard label (miscellaneous dangerous goods) for packages and containers Size: 100 × 100 mm diamond Waterproof synthetic (Yupo) paper, not regular paper Self-adhesive Sold in p
 
-## IT & Electronics (341 items)
+## IT & Electronics (342 items)
 
 - IT-0938: Conference Room Multi-TV Installation (HDMI Splitter) — Wall-mounted TVs for conference rooms, briefing rooms and ops centers One PC feeds every screen through an HDMI splitter, so the room sees the same slide from any seat Supply of TVs (75-inch shown), w
 - IT-0001: LG 65" 4K UHD Digital Signage Display 65UH5N-M — 65" UHD 4K (3840 × 2160) IPS panel Brightness 500 nit Contrast 1,100:1 (dynamic 1,000,000:1) Viewing angle 178° × 178° Haze 28% 24/7 operation, 50,000-hour lifetime Inputs: HDMI × 3 (4K 60Hz, HDCP 2.2
@@ -4168,6 +4168,7 @@
 - IT-0944: N-SAN Mobile Pivot TV Stand TTV-460E, up to 75" — Mobile TV stand on casters with laptop/AV shelf Fits TVs up to 75" (191 cm) Max load 40 kg VESA up to 600 × 400 mm Pivot: rotates 0° to +90° for portrait or landscape Tool-free tilt +5° to −10° with h
 - IT-0945: N-SAN Heavy-Duty Mobile TV Stand TTL-600B, 60"–120" — Heavy-duty dual-column mobile TV cart for large displays Fits 60"–120" screens TV load capacity 100 kg VESA 200×200 up to 1000×600 mm Height adjustable, 1,250–1,600 mm Tool-free tilt +5° to −12° Camer
 - IT-0946: N-SAN Heavy-Duty Ceiling TV Mount PC-90C, 90"–105" — Ceiling TV mount for very large displays Fits 90"–105" screens Max load 120 kg VESA up to 1000 × 800 mm Tilt set at installation: 0°, 15°, 30° or 45° (separate holes per angle so heavy displays do not
+- IT-0947: N-SAN Extra-Large Mobile TV Stand FS-80, 40"–100" — Extra-large mobile TV stand for signage and large displays Fits 40"–100" screens TV load capacity 100 kg; shelf 15 kg VESA 200×200 up to 800×600 mm Mount height (to VESA center) 1,085 / 1,215 / 1,345 
 
 ## Industrial & Tools (264 items)
 
