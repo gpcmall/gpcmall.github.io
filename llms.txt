@@ -1,0 +1,44 @@
+# Supply Run (gpcmall.com)
+
+> Supply Run is a Korea-based supplier for U.S. Forces Korea (USFK) units. It sells office supplies, ink and toner, GSA office furniture, safety gear, IT equipment, tools, custom signs and facility services, and delivers to every U.S. military installation in South Korea. Quotes are VAT-exempt and come with Form 889 for Government Purchase Card (GPC) holders. It is operated by Happy Trading Co., Ltd.
+
+## Key facts
+- Operator: Happy Trading Co., Ltd., Republic of Korea (Business Registration No. 853-88-01089)
+- U.S. federal registration: SAM UEI ERKYUTEUJ678, CAGE code 109HF
+- GSA Multiple Award Schedule contract 47QSMS24D001L (office furniture); other items are sold on the open market
+- Payment: Government Purchase Card (GPC), GSA orders, contracts (DD250 / WAWF invoicing)
+- Paperwork with each GPC quote: itemized quote, Form 889, USFK VAT-exemption purchase certificate
+- Delivery area: all USFK installations, Area I–VI — Camp Humphreys, Osan Air Base, Kunsan Air Base, Camp Casey, USAG Yongsan, USAG Daegu (Camp Walker, Camp Henry), Camp Carroll, Busan
+- Store: Supply Center Osan, Exchange Mall, Bldg. 965, Osan Air Base, open daily 1000–1900
+- Contact: sales@gpcmall.com · +82-505-008-1950
+- Services: free site survey and 3D layout for furniture and fit-out jobs; delivery, assembly and installation; sourcing of unlisted items by part number or link
+- Not affiliated with or endorsed by the U.S. Government, DoD or any U.S. military service
+
+## Pages
+- [Home](https://gpcmall.com/): services, how GPC buying works, FAQ, quote request form
+- [Interactive catalog](https://gpcmall.com/products.html): search products and build a quote list
+- [Text catalog](https://gpcmall.com/catalog/): every listed product by category, readable without JavaScript
+- [Full product list for AI tools](https://gpcmall.com/llms-full.txt)
+- [Privacy policy and terms](https://gpcmall.com/privacy.html)
+
+## Catalog categories
+- [Custom Signs & Printing](https://gpcmall.com/catalog/printing.html)
+- [GSA Furniture](https://gpcmall.com/catalog/furniture.html)
+- [Office Supplies](https://gpcmall.com/catalog/office.html)
+- [Ink & Toner](https://gpcmall.com/catalog/toner.html)
+- [Safety & PPE](https://gpcmall.com/catalog/safety.html)
+- [IT & Electronics](https://gpcmall.com/catalog/it.html)
+- [Industrial & Tools](https://gpcmall.com/catalog/industrial.html)
+- [Industrial Furniture](https://gpcmall.com/catalog/indfurn.html)
+- [Interior Greenery](https://gpcmall.com/catalog/greenery.html)
+- [Medical & Water Testing](https://gpcmall.com/catalog/medical.html)
+- [Events, Fitness & Rentals](https://gpcmall.com/catalog/events.html)
+- [Container](https://gpcmall.com/catalog/container.html)
+
+## FAQ
+- Can a GPC card holder buy from a Korean vendor? Yes. Supply Run is SAM registered and provides Form 889 and the VAT-exemption purchase certificate with every quote.
+- Do you deliver outside Humphreys and Osan? Yes, to every USFK installation in Area I–VI.
+- Can you quote an item that is not listed? Yes. Send a part number, model or link and it will be sourced in Korea or imported.
+- Can furniture be bought through GSA? Yes, under GSA MAS contract 47QSMS24D001L.
+- Do you invoice through WAWF? Yes, for contract orders (DD250 and WAWF invoice).
+- How fast is a quote? Usually within one to two business days.
