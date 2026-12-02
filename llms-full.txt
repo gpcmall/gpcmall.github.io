@@ -3825,7 +3825,7 @@
 - SF-0820: Vehicle ABC Dry Chemical Fire Extinguisher 0.7 kg with Mounting Strap — ABC dry chemical powder fire extinguisher for vehicles 0.7 kg White body Includes mounting strap Korean type approval BEVS 16673
 - SF-0821: Class 9 Lithium Battery Hazard Label, 100 × 100 mm (200 Pack) — Class 9 lithium battery hazard label (miscellaneous dangerous goods) for packages and containers Size: 100 × 100 mm diamond Waterproof synthetic (Yupo) paper, not regular paper Self-adhesive Sold in p
 
-## IT & Electronics (338 items)
+## IT & Electronics (339 items)
 
 - IT-0938: Conference Room Multi-TV Installation (HDMI Splitter) — Wall-mounted TVs for conference rooms, briefing rooms and ops centers One PC feeds every screen through an HDMI splitter, so the room sees the same slide from any seat Supply of TVs (75-inch shown), w
 - IT-0001: LG 65" 4K UHD Digital Signage Display 65UH5N-M — 65" UHD 4K (3840 × 2160) IPS panel Brightness 500 nit Contrast 1,100:1 (dynamic 1,000,000:1) Viewing angle 178° × 178° Haze 28% 24/7 operation, 50,000-hour lifetime Inputs: HDMI × 3 (4K 60Hz, HDCP 2.2
@@ -4165,6 +4165,7 @@
 - IT-0941: Stonehill MS-01 PRO Metal Wide Monitor Stand with Phone/Tablet Slot — Wide metal monitor riser Built-in slot for phone or tablet Color: black Approx. 900 mm wide
 - IT-0942: Samsung 27" ViewFinity S6 QHD IPS Monitor S27F610 — Model LS27F610EAKXKR 27-inch (68.4 cm) QHD IPS panel Pivot support AC 100–240 V (free voltage)
 - IT-0943: TIS Heavy-Duty Color Nylon Cable Ties (100 Pack) — Nylon cable ties, 100 per bag Colors: green, red, black, blue, yellow, white Sizes: 150 × 3.6, 200 × 4.8, 250 × 5.2, 300 × 7.2, 350 × 7.6, 400 × 7.6 mm
+- IT-0944: N-SAN Mobile Pivot TV Stand TTV-460E, up to 75" — Mobile TV stand on lockable casters with laptop/AV shelf Fits TVs up to 75" (191 cm) Max load 40 kg VESA up to 600 × 400 mm Pivot: rotates 0° to +90° for portrait or landscape Tool-free tilt +5° to −1
 
 ## Industrial & Tools (264 items)
 
