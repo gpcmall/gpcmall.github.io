@@ -3827,7 +3827,7 @@
 - SF-0820: Vehicle ABC Dry Chemical Fire Extinguisher 0.7 kg with Mounting Strap — ABC dry chemical powder fire extinguisher for vehicles 0.7 kg White body Includes mounting strap Korean type approval BEVS 16673
 - SF-0821: Class 9 Lithium Battery Hazard Label, 100 × 100 mm (200 Pack) — Class 9 lithium battery hazard label (miscellaneous dangerous goods) for packages and containers Size: 100 × 100 mm diamond Waterproof synthetic (Yupo) paper, not regular paper Self-adhesive Sold in p
 
-## IT & Electronics (346 items)
+## IT & Electronics (347 items)
 
 - IT-0938: Conference Room Multi-TV Installation (HDMI Splitter) — Wall-mounted TVs for conference rooms, briefing rooms and ops centers One PC feeds every screen through an HDMI splitter, so the room sees the same slide from any seat Supply of TVs (75-inch shown), w
 - IT-0001: LG 65" 4K UHD Digital Signage Display 65UH5N-M — 65" UHD 4K (3840 × 2160) IPS panel Brightness 500 nit Contrast 1,100:1 (dynamic 1,000,000:1) Viewing angle 178° × 178° Haze 28% 24/7 operation, 50,000-hour lifetime Inputs: HDMI × 3 (4K 60Hz, HDCP 2.2
@@ -4175,6 +4175,7 @@
 - IT-0949: N-SAN Mobile Monitoring TV Stand PMS-TE, up to 65" — Low mobile monitoring stand for conference rooms, briefing rooms and stages (confidence monitor) Fits TVs up to 65" (165 cm) Max load 40 kg VESA up to 600 × 400 mm Tilts up to +45° for a clear view fr
 - IT-0950: N-SAN Mobile Medical Monitor Cart EMC-11 — Mobile workstation cart with single monitor arm head, for hospitals, clinics, offices, classrooms and labs Fits 15"–32" monitors up to 7 kg (32" requires VESA 75×75 or 100×100) VESA 75×75 / 100×100 mm
 - IT-0951: N-SAN Mobile Stand for 110" Interactive Whiteboard ES-110 — Extra-large mobile stand for interactive whiteboards and signage, made for 110" displays such as the Samsung 110UM5J Max load 130 kg VESA up to 1500 × 800 mm TV center height 1,450 mm Built-in 69 cm s
+- IT-0952: N-SAN Mantis Pro Dual Monitor Arm MTS-32 — Dual monitor arm (Mantis Pro arm), gas-spring, clamps to the desk Holds two 15"–32" (38–81 cm) monitors, 2–9 kg each VESA 75×75 / 100×100 mm Tilt +60° to −60° Swivel ±90° at the VESA head; arm joints 
 
 ## Industrial & Tools (264 items)
 
