@@ -4184,7 +4184,7 @@
 - MH-0026: Wire Mesh Security Cage / Storage Enclosure (Custom) — Steel-frame wire mesh enclosure for secure storage of equipment, supplies and sensitive items Walls and roof panels with lockable door Powder-coated finish Sized to your room, freestanding or against 
 - MH-0024: Safe & Heavy Equipment Relocation Service (Stairs Included) — Moves GSA security containers, safes, cages and heavy machines between rooms, buildings and bases Powered tracked stair climber carries loads up to 1 ton (2,200 lb) up and down stairs where there is n
 - MH-0028: Returnable Plastic Pallet Sleeve Box (Collapsible) — Reusable plastic sleeve box on a plastic pallet with lid, for shipping and storing parts, supplies and gear Safe load 1 ton (load-tested to 4.46 t) Replaces single-use cardboard boxes and folds flat f
-- HV-0056: Vehicle Exhaust Extraction Hose Reel System with Blower (KOREEL WGS-B Series) — Hose reel with exhaust fan that captures hot engine exhaust in hangars, maintenance bays, motor pools, training shops and labs, and vents it outside through ducting Ceiling or wall mount (within 2 m h
+- HV-0056: Vehicle Exhaust Extraction Hose Reel System with Blower (KOREEL WGS-B Series) — Hose reel with exhaust fan that captures hot engine exhaust in hangars, maintenance bays, motor pools, training shops and labs, and vents it outside through ducting Ceiling or wall mount Site survey, 
 - HV-0005: Air conditioner refrigerant_K-410A 10kg
 - HV-0008: Argon Regulator
 - VH-0001: Battery CR123A
