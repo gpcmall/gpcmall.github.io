@@ -578,13 +578,40 @@ document.addEventListener('submit',function(e){var f=e.target;gtag('event','gene
 <label>Name &amp; rank<input type="text" name="name" required autocomplete="name"></label>
 <label>Unit / organization<input type="text" name="unit"></label>
 <label>Email<input type="email" name="email" required autocomplete="email"></label>
-<label>Delivery area<select name="area">
-<option>Area I (Casey, Hovey, Red Cloud)</option>
-<option>Area II (Yongsan, K-16)</option>
-<option>Area III (Humphreys)</option>
-<option>Area IV (Daegu, Carroll, Busan, Chinhae)</option>
-<option>Area V (Osan, Daegu AB, Gwangju AB)</option>
-<option>Area VI (Kunsan)</option>
+<label>Delivery base<select name="area" required>
+<option value="" disabled selected>Select a base</option>
+<optgroup label="Area I">
+<option>Camp Casey</option>
+<option>Camp Hovey</option>
+<option>Camp Red Cloud</option>
+<option>Rodriguez Live Fire Complex</option>
+</optgroup>
+<optgroup label="Area II">
+<option>USAG Yongsan</option>
+<option>K-16 Air Base (Seoul AB)</option>
+</optgroup>
+<optgroup label="Area III">
+<option>Camp Humphreys</option>
+<option>Suwon Air Base</option>
+</optgroup>
+<optgroup label="Area IV">
+<option>Camp Walker</option>
+<option>Camp Henry</option>
+<option>Camp George</option>
+<option>Camp Carroll</option>
+<option>Camp Mujuk</option>
+<option>Busan (Pier 8)</option>
+<option>Chinhae (Fleet Activities)</option>
+</optgroup>
+<optgroup label="Area V">
+<option>Osan Air Base</option>
+<option>Daegu Air Base</option>
+<option>Gwangju Air Base</option>
+</optgroup>
+<optgroup label="Area VI">
+<option>Kunsan Air Base</option>
+</optgroup>
+<option>Other (note in message)</option>
 </select></label>
 <label class="full">How will you pay?<select name="payment">
 <option>Government Purchase Card (GPC)</option>
