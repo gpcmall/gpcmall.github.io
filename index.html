@@ -131,6 +131,15 @@ nav a.btn-accent{padding:12px 20px;margin-left:8px;color:var(--navy)}
 /* products */
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:40px}
 .sec-head p{margin:0;font-size:16px;line-height:1.6;color:var(--body);max-width:420px}
+form.psearch{flex:1 1 320px;max-width:520px;min-width:0;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;background:none;border:0;padding:0}
+.psearch label{font-size:14px;font-weight:600;color:var(--ink)}
+.psearch .row{display:flex;border:2px solid var(--navy);background:#fff}
+.psearch input{flex:1;min-width:0;border:0;padding:14px 16px;font-size:16px;font-family:inherit;color:var(--ink);background:transparent}
+.psearch input:focus{outline:none}
+.psearch .row:focus-within{box-shadow:0 0 0 3px rgba(224,162,59,.45)}
+.psearch button{flex:none;border:0;background:var(--navy);color:var(--paper);padding:0 22px;font-size:16px;font-weight:600;font-family:inherit;cursor:pointer}
+.psearch button:hover{background:var(--navy2)}
+.psearch small{font-size:13px;color:var(--body)}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{background:#fff;border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:14px}
 .card h3{font-weight:700;font-size:21px}
@@ -355,6 +364,11 @@ document.addEventListener('submit',function(e){var f=e.target;gtag('event','gene
 <div class="sec-head">
 <div><p class="mono eyebrow">PRODUCTS</p><h2 class="sec">USFK supplies, quoted for your card</h2></div>
 <p>5,000+ items to search and add to one quote list. <a href="products.html">Browse all products</a>. Not listed? Send a part number, a model or a link.</p>
+<form class="psearch" action="products.html" method="get" role="search">
+<label for="home-q">Search products</label>
+<div class="row"><input id="home-q" name="q" type="search" placeholder="e.g. toner 26A, office chair, safety boots" autocomplete="off"><button type="submit">Search</button></div>
+<small>Search by item name, brand, model or part number.</small>
+</form>
 </div>
 <div class="grid3">
 <article class="card dark">
