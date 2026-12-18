@@ -4449,7 +4449,7 @@
 - TL-0375: GRACO 390 PC Electric Airless Sprayer — Compact electric airless paint sprayer Portable for maintenance painting
 - TL-0376: GRACO TrueCoat Pro-X Fine Finish Handheld Sprayer — Cordless handheld airless sprayer for fine finish on doors, trim and furniture Battery operated
 
-## Motor Pool (65 items)
+## Motor Pool (75 items)
 
 - TL-0327: GRACO Lubrication System for Vehicle Maintenance Shops – Design & Installation — Turnkey shop lube system built with GRACO pumps, hose reels, meters and piping Oil, grease, ATF, coolant, DEF and used-oil lines to each service bay Site survey, layout design, installation and test r
 - TL-0328: GRACO AODP-T Portable Diaphragm Pump Package — Air-operated double diaphragm (AODD) pump mounted on a mobile cart Transfers oil, coolant, waste fluids and chemicals from drums or tanks Suction and discharge hose set included Package configured to 
@@ -4459,28 +4459,38 @@
 - TL-0332: GRACO Multi-Station Dispense Consoles & Accessories — Wall or floor console that groups oil, ATF and coolant dispense valves at each service bay Keeps hoses and meters organized Drip pans and accessories available
 - TL-0333: GRACO AGP-PT Air Grease Pump Package — Air-operated grease pump for 18–20 kg grease pails on a mobile cart High-pressure grease hose and grease gun included For heavy equipment and vehicle chassis greasing
 - TL-0334: GRACO AGP-DT PLUS Portable Grease Pump Package — Air-operated grease pump on a 200 L drum with wheeled cart High-pressure hose and grease gun included For workshops greasing large fleets
-- TL-0335: GRACO Fire-Ball 300 5:1 Air-Operated Oil Pump — 5:1 ratio air-operated piston pump for motor oil, gear oil and ATF Mounts on drum, bulk tank or wall Supplies multiple hose reels in a lube system
+- TL-0335: GRACO Fire-Ball 300 5:1 Air-Operated Oil Pump — 5:1 ratio air-operated piston pump for motor oil, gear oil and ATF Mounts on drum, bulk tank or wall Supplies multiple hose reels in a lube system Part 204254 (200 L drum)
 - TL-0336: GRACO Fire-Ball 300 50:1 Air-Operated Grease Pump — 50:1 ratio air-operated pump for grease Mounts on drum or bulk container Supplies grease reels and dispense valves
 - TL-0337: GRACO Oil King 25 gal (95 L) Used-Oil Receiver — Mobile used-oil drain receiver, 25 gal (95 L) Large drain pan for under-vehicle draining Wheeled for easy movement and emptying
 - TL-0338: GRACO Oil Ace Used-Oil Drain — Mobile used-oil drain unit with drain funnel For vehicle oil changes on lifts and pits Wheeled tank
 - TL-0339: GP-960BS Automatic Transmission Fluid (ATF) Exchanger — Automatic transmission fluid flush and exchange machine Exchanges old ATF with new fluid at equal volume Control panel with gauges For vehicle maintenance shops
-- TL-0340: GRACO SD Series Electronic Meters — Electronic oil dispense meter gun for motor oil, gear oil and ATF Digital display of dispensed volume Durable for daily shop use
-- TL-0341: GRACO LD Series Electronic Meters – Manual and Preset — Electronic oil meter gun, manual or preset dispense Set the volume and dispense automatically For oil, ATF and antifreeze
+- TL-0340: GRACO SD Series Electronic Meters — GRACO SD Series oil meter gun – manual (SDM5/SDM15) and preset (SDP5/SDP15) Flow 0.4–53 lpm Max working pressure 1,500 psi (103.4 bar) Accuracy ±0.5% Units: liters, quarts, pints, gallons Inlet 1/2 or
+- TL-0341: GRACO LD Series Electronic Meters – Manual and Preset — GRACO LD Series oil meter gun – manual LDM5 and preset LDP5 Flow 0.4–19 lpm Max working pressure 1,000 psi (69 bar) Accuracy ±0.5% Inlet 3/8 in npt, outlet 1/2 in npt 1 preset (LDP5) Operating temp 0–
 - TL-0342: GRACO EM6 / EM12 Electronic Oil Meters — Electronic oil meter gun Digital volume display For workshop oil dispensing Flow: Up to 45 lpm Inlet: 1/2 in or 3/4 in NPT swivel Outlet: 1/2 in NPT Fluids: Petroleum and synthetic oils (not for antif
 - TL-0343: GRACO Manually Operated Grease Guns, Accessories and Fittings — Lever and pistol-grip grease guns Couplers, extensions and grease fittings
 - TL-0344: GRACO Accu-Shot Grease Dispense Valve — Grease control valve for hose-reel grease lines Accurate shot-by-shot dispensing
 - TL-0345: GRACO Pro-Shot Grease Dispense Valve — Grease control valve with grip handle for hose-reel grease lines Built for daily shop use
 - TL-0346: GRACO XDV20 Control Valve — Fluid dispense control valve for oil and lubricant lines Heavy-duty construction Flow: Up to 20 gpm (75.7 lpm) Max working pressure: 1,500 psi (103.4 bar) Inlet: 1/2 in or 3/4 in NPT with swivel Exten
-- TL-0347: GRACO SDV15 Control Valve — Fluid dispense control valve for oil and lubricant lines Flow: Up to 15 gpm (56.8 lpm) Max working pressure: 1,500 psi (103.4 bar) Inlet: 1/2 in NPT with swivel Fluids: Oil, gear lube, antifreeze Weig
+- TL-0347: GRACO SDV15 Control Valve — Non-metered oil dispense valve for motor oil, ATF and antifreeze Max flow 56.8 lpm Max working pressure 103.4 bar (1,500 psi) Inlet 1/2 in npt(f) swivel, outlet 3/4-16 straight thread O-ring boss Oper
 - TL-0348: GRACO Mechanical Meters – Dispense Meters and Control Valves — Mechanical oil dispense meters with analog counter For oil, ATF and antifreeze lines
-- TL-0349: GRACO XD Hose Reels — Heavy-duty spring-driven hose reels for oil, grease, air and water Ceiling, wall or floor mounting Frame sizes: XD 40 / XD 50 (1 in or 1.5 in port) Low pressure models: Air, water, fuel, waste-oil eva
+- TL-0349: GRACO XD Hose Reels — Heavy-duty dual-pedestal spring-rewind hose reels for lube trucks and heavy equipment service Sealed spring, steel spool on sealed roller bearings, narrow reel fits more reels in tight space Sizes 10 
 - TL-0350: GRACO SD Series Cord & Light Reels — Spring-driven cord and work-light reels Ceiling or wall mounting for service bays
-- TL-0351: GRACO SD Series Hose Reels — Professional, durable spring-driven hose reels designed for daily use Oil, grease, air and water versions Fluids: Air, water, antifreeze, washer fluid, oil, grease Max pressure: Air/water 300 psi Oil 
+- TL-0351: GRACO SD Series Hose Reels — Professional single-pedestal spring-rewind hose reels with metal spool for daily shop use Sizes 10 and 20 Air, water, antifreeze, washer fluid: 300 psi (20.7 bar), 3/8 or 1/2 in hose, 35–65 ft (11–20 
 - TL-0352: GRACO 750 Series Hose Reels — Spring-driven hose reels for oil, grease, air and water Industrial service bays Application: Oil or fuel transfer (specify when ordering) Hose capacity: 1 in ID x 15 m or 3/4 in ID x 23 m Inlet / outl
 - TL-0353: GRACO 700 Series Hose Reels — Spring-driven hose reels for oil, grease, air and water Shop and plant use Max working pressure: 1,500 psi (10 MPa, 102 bar) Typical hose (oil): 1/2 in x 75 ft (12.7 mm x 22.9 m) Typical hose (transfe
 - TL-0354: GRACO Oil & Grease Hose Reels – Wall Bank Installation — Multiple oil and grease hose reels mounted in a row at each service bay Supplied by central pumps Quote per bay layout
 - TL-0355: GRACO GAD-T Portable DEF (Urea) Dispenser — Mobile diesel exhaust fluid (urea / AdBlue) dispenser with pump, hose and nozzle Tank on a wheeled base For service centers and fleet yards
 - TL-0356: GRACO Injecto-Flo Electric Lubrication Pump — Electric pump for automatic single-line lubrication of machines Delivers oil or grease to injectors at set intervals EO-3 model: 115 or 230 VAC motor direct-coupled to gear pump EO-3 reservoir: 3.6 L 
+- TL-0377: GRACO LD Enclosed Hose Reels (Air / Water / Oil / Grease) — Enclosed plastic hose reel for general shop use, protects user and extends hose life Wall, ceiling, bench, table or tank-top mounting Full-flow swivel, spring tension adjustable under pressure Air: HE
+- TL-0378: GRACO SD Composite Spool Hose Reels — Single-pedestal hose reel with lightweight composite spool that will not dent or corrode For standard use in general repair shops Guide arm repositions for bench, ceiling or wall Size 20 Air/water/ant
+- TL-0379: GRACO Mini Fire-Ball 225 Air-Operated Oil Pump — Compact air-operated oil pump for drums and bulk tanks Part 248097 Supplies SD / LD meter guns and hose reels in a shop oil system Durable, high output, low service cost
+- TL-0380: GRACO Fire-Ball 50:1 Portable Pail Grease Dispenser (226069) — Portable grease package for 15 kg pails Includes Fire-Ball 50:1 pump 239877, dispense kit with 3.7 m x 6.4 mm fluid hose 222069, follower plate 220653, cover 222059
+- TL-0381: GRACO Fire-Ball 50:1 Cart-Mounted Pail Topper (226012) — Mobile grease package for 15 kg pails on a wheeled cart Includes pump 239877, dispense kit 222069 (3.7 m x 6.4 mm hose), holster 203976, cart 203650, elevator 203664, inductor plate 204351
+- TL-0382: GRACO Fire-Ball 50:1 Stationary Drum Grease Package (225016) — Stationary grease package for 180 kg drums Includes pump 239888, hose and fitting kit 222072 (1.8 m x 6.4 mm fluid hose, 1.8 m x 9.5 mm air hose), follower plates 220653 / 223845, cover 200326
+- TL-0383: GRACO Fire-Ball 50:1 Topper-Inductor Grease Package (226013) — Grease package for 180 kg drums with elevator and inductor plate Includes pump 239888, hose and fitting kit 204467, carriage 204461, elevator 204385, inductor plate 204353, base 205339
+- TL-0384: GRACO Hurricane Electric Oil Pump Package — Electric oil pump package for small and mid-size shops, set up in about 10 minutes Ideal for low-viscosity synthetic engine oils 220 V, 6.0 lpm, 7.6 m hose, meter accuracy ±1.5% Models: 249300 meter t
+- TL-0385: GRACO Blue Devil Fuel Transfer Pump — Electric fuel transfer pump 260000: 12 VDC, 38 lpm 260022: 220 VAC, 45 lpm Hose and suction tube included Options: fuel meter 260414 (liters, 3/4 npt), Blue Devil kit (nozzle, bung adapter, 0.9 m suct
+- TL-0386: GRACO APEX Oil Transfer Pump — Electric oil transfer system 260100: 12 VDC, 38 lpm 260104: 220 VAC, 45 lpm 3/4 in hose, 1 x 34 in suction tube and 3/4 in dispense valve included Fluids: synthetic and petroleum oils, used oil, antif
 - VH-0001: Battery CR123A
 - VH-0011: Battery Delkor DF 65-900
 - VH-0006: KIXX Engine Clean 1L
