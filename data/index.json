@@ -27,7 +27,12 @@
  {
   "slug": "industrial",
   "title": "Industrial & Tools",
-  "count": 434
+  "count": 364
+ },
+ {
+  "slug": "motorpool",
+  "title": "Motor Pool",
+  "count": 70
  },
  {
   "slug": "indfurn",

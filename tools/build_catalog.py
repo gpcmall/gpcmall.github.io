@@ -10,7 +10,7 @@ SITE = 'https://gpcmall.com'
 PER = 250
 CATS = [("printing", "Custom Signs & Printing"), ("container", "Container"), ("greenery", "Interior Greenery"),
         ("furniture", "GSA Furniture"), ("office", "Office Supplies"), ("toner", "Ink & Toner"),
-        ("safety", "Safety & PPE"), ("it", "IT & Electronics"), ("industrial", "Industrial & Tools"),
+        ("safety", "Safety & PPE"), ("it", "IT & Electronics"), ("industrial", "Industrial & Tools"), ("motorpool", "Motor Pool"),
         ("indfurn", "Industrial Furniture"), ("medical", "Medical & Water Testing"),
         ("events", "Events, Fitness & Rentals")]
 BLURB = {
@@ -23,6 +23,7 @@ BLURB = {
     "safety": "Safety gear and PPE: ladders, spill kits, flammable cabinets, AEDs, fire extinguishers, signs and labels.",
     "it": "IT and electronics: monitors, TVs, shredders, cables, networking and accessories.",
     "industrial": "Tools, material handling, hand carts, utility vehicles and maintenance supplies.",
+    "motorpool": "Motor pool and vehicle maintenance equipment: GRACO oil and grease pumps, hose reels, oil meters, used-oil drains, DEF dispensers, shop lube system installation and vehicle maintenance supplies.",
     "indfurn": "Industrial furniture: workbenches, tool cabinets, shelving, hazardous material cabinets.",
     "medical": "AEDs and cabinets, first aid and water testing supplies.",
     "events": "Event, recreation and fitness equipment, arcade and game machines, rentals.",

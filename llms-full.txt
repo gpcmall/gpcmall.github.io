@@ -45,7 +45,7 @@
 
 # Full product list
 
-## Custom Signs & Printing (31 items)
+## Custom Signs & Printing (34 items)
 
 - CP-2365: Custom 3D Wall Lettering Sign (Foamex) – Forward Repair Activity-Korea — Foamex (PVC foam) letters, 70 mm thick, up to 600 mm tall Any paint color, matte or gloss Design proof before production Installed on site, high walls by lift About 2 weeks lead time Shown: installed 
 - CP-2366: Custom Magnetic Bulletin Board with Locking Acrylic Doors — Made to your size Acrylic hinged doors with lock Magnetic fabric board, fabric color of your choice Aluminum frame in silver or black Installed on site About 2–3 weeks lead time
@@ -77,7 +77,10 @@
 - CP-2382: Custom LED Backlit Unit Crest Sign – 41st Signal Battalion “Victory’s Voice!” — Size: up to 1,100 mm (approx. 43.3 in) diameter LED backlight included Layered unit crest with raised lettering for unit name and motto, wood-tone ring Design proof provided Made to order
 - CP-2383: Custom LED Backlit Unit Crest Sign – 3rd Military Intelligence Battalion “Third Is First” — Size: per customer requirement LED backlight included Layered unit crest (“Winged Vigilance”) with raised lettering for unit name and motto, wood-tone ring Design proof provided Made to order
 - CP-2384: Custom Door Logo Sign – Army Substance Abuse Program (ASAP) — Material: Acrylic / Foamex (PVC foam board) Size: per customer requirement Program logo panel with cut lettering, door or wall mount Design proof provided Made to order
+- CP-2440: Custom Acrylic Unit Crest Wall Sign – USANEC CP-Casey Company Crests — Your unit or company crest printed in full color on acrylic and cut to the shape of the emblem Size, thickness, quantity and mounting all made to your specs Wall-mounted, for hallways, HQ lobbies and 
+- CP-2441: JDKAT V-COM OUT-C Outdoor Curved / Corner LED Display — Waterproof outdoor LED video wall cabinets with flexible corner design, built to fit building corners and curved walls 90° corner or gentle curve media facade, combined with flat cabinets for one seam
 - CP-2439: Custom Safety Sticker – Bilingual "CAUTION Wet Floor" Sign — Custom printed safety stickers and floor signs made to your wording, size and colors Bilingual English/Korean text available, for buildings with Korean staff or visitors Shown: "CAUTION – Wet Floor" d
+- CP-2445: Custom Logo Reusable Click Hand Warmer – Unit / Organization Gel Heat Pack — Reusable gel hand warmer – click the metal disc and it heats up instantly; boil 10–15 min to reset and use again Your unit crest, logo, name and phone number printed in full color Round clear PVC pack
 
 ## Container (3 items)
 
@@ -1742,7 +1745,7 @@
 - FN-1879: N-SAN Mobile Height-Adjustable Laptop Table SW-A02 — Mobile sit-stand laptop side table on casters Top 700 × 520 mm Load 8 kg Gas-spring height adjustment 750–1,050 mm with easy lever Long slot holds a phone or tablet with a cable pass-through Round cup
 - FN-1880: N-SAN Mobile Sit-Stand Desk with Keyboard Tray PJS-8 — Mobile height-adjustable sit-stand desk on casters with separate keyboard tray Top 800 × 400 mm, keyboard tray 793 × 300 mm Load: top 5 kg, keyboard tray 3 kg Height to top 800–1,200 mm, adjusted with
 
-## Office Supplies (1083 items)
+## Office Supplies (1086 items)
 
 - CP-0033: 3M Thermal Laminating Pouches 200sh/pk
 - CP-0032: A3 Hot & Cold Laminator — A3 4-roller anti-jam up to 250mic
@@ -2802,6 +2805,9 @@
 - CL-0217: Steeledge Dome Top Steel Trash Can 45.4L – Gray — Size: 38.1 x 76.0 cm (Dia. x H) 45.4L (12 gal.) Gray painted steel, stainless push lid Push-flap dome lid Indoor lobbies, hallways and offices Brand: Trust Steeledge
 - CL-0218: Steeledge Dome Top Steel Trash Can 45.4L – Burgundy — Size: 38.1 x 76.0 cm (Dia. x H) 45.4L (12 gal.) Burgundy painted steel, brass-tone push lid Push-flap dome lid Indoor lobbies, hallways and offices Brand: Trust Steeledge
 - CL-0219: Steeledge Dome Top Steel Trash Can 45.4L – Green — Size: 38.1 x 76.0 cm (Dia. x H) 45.4L (12 gal.) Green painted steel, stainless push lid Push-flap dome lid Indoor lobbies, hallways and offices Brand: Trust Steeledge
+- CL-0220: Wall-Mounted Hand Towel Dispenser – Mini (300) — Lockable folded paper towel case for restrooms and break rooms Size: 300 W x 140 D x 300 H mm Key lock Surface-mounted on the wall
+- CL-0221: Hand Towel Dispenser & Waste Bin Cabinet – Surface-Mounted (750–1500 mm) — Paper towel dispenser on top, built-in waste bin below, in one wall cabinet Width 300 x depth 140 mm Height: 750 / 900 / 1000 / 1200 / 1400 / 1500 mm Key lock Surface-mounted (projects from the wall)
+- CL-0222: Hand Towel Dispenser & Waste Bin Cabinet – Recessed (750–1500 mm) — Paper towel dispenser on top, built-in waste bin below, set flush into the wall Width 300 x depth 140 mm Height: 750 / 900 / 1000 / 1200 / 1400 / 1500 mm Key lock Wall opening: 45 mm smaller than the 
 - FN-0663: Umbrella Rack, 24-Hole, Large Capacity — 24 umbrella slots Large-capacity stand for lobbies, restaurants and dining facilities
 - CL-0016: Ethanol Disinfection Spray 500 ml — Ethanol-based surface and hand disinfectant 500 ml trigger spray bottle
 - CP-2396: HERKKA File Folders, 1/3-Cut Tab, Letter Size, 120 Pack — Colored file folders 1/3-cut tabs Letter size Assorted 6 colors 120 per pack
@@ -3239,11 +3245,15 @@
 - TN-0012: HP 14A CF214A Black Toner — For LaserJet Enterprise 700 M712 / M725
 - TN-0013: Samsung CLT-W808 Waste Toner Container — For SL-X4220RX / X4250LX / X4300LX
 
-## Safety & PPE (585 items)
+## Safety & PPE (589 items)
 
 - SF-0113: 3M 6200 Half Facepiece Reusable Respirator with 2091K Filters
 - SF-0504: 3M 6800 Full Facepiece Respirator
 - SF-0505: 3M 6897 Head Harness for 6700/6800/6900 Masks
+- SF-0822: 3M 6894 Nose Cup Assembly for 6800 Full Facepiece — Replacement nose cup for the 3M 6800 full facepiece respirator Fits around the wearer's nose and mouth inside the mask
+- SF-0823: 3M 6893 Inhalation Valve for 6800 Full Facepiece — Replacement inhalation valve (flapper) that sits under each cartridge port of the 3M 6800 full facepiece respirator Replace when torn, curled or stiff
+- SF-0824: 3M 6895 Inhalation Gasket for 6000 Half / 6000 Full Facepiece Masks — Replacement silicone inhalation port gasket Fits 3M 6100 (S), 6200 (M), 6300 (L) half facepieces and 6700 (S), 6800 (M), 6900 (L) full facepieces Replace if lost, damaged or deformed 20 per pack, 80 p
+- SF-0825: 3M 6896 Adapter Gasket for 6800 Full Facepiece — Replacement center adapter gasket for the 3M 6800 full facepiece respirator (part 6896 on the 6800 parts diagram)
 - SF-0210: 3M Earmuffs H10A — Color: Black & Red NRR 30dB for moderate to high noise exposure
 - SF-0287: 3M Level-5 Cut Resistant Gloves — Size S/M/L EN388 Certified Brand: 3M
 - SF-0300: Ankle Compression Sleeves — Color: Black & Orange
@@ -3827,7 +3837,7 @@
 - SF-0820: Vehicle ABC Dry Chemical Fire Extinguisher 0.7 kg with Mounting Strap — ABC dry chemical powder fire extinguisher for vehicles 0.7 kg White body Includes mounting strap Korean type approval BEVS 16673
 - SF-0821: Class 9 Lithium Battery Hazard Label, 100 × 100 mm (200 Pack) — Class 9 lithium battery hazard label (miscellaneous dangerous goods) for packages and containers Size: 100 × 100 mm diamond Waterproof synthetic (Yupo) paper, not regular paper Self-adhesive Sold in p
 
-## IT & Electronics (348 items)
+## IT & Electronics (349 items)
 
 - IT-0938: Conference Room Multi-TV Installation (HDMI Splitter) — Wall-mounted TVs for conference rooms, briefing rooms and ops centers One PC feeds every screen through an HDMI splitter, so the room sees the same slide from any seat Supply of TVs (75-inch shown), w
 - IT-0001: LG 65" 4K UHD Digital Signage Display 65UH5N-M — 65" UHD 4K (3840 × 2160) IPS panel Brightness 500 nit Contrast 1,100:1 (dynamic 1,000,000:1) Viewing angle 178° × 178° Haze 28% 24/7 operation, 50,000-hour lifetime Inputs: HDMI × 3 (4K 60Hz, HDCP 2.2
@@ -4177,8 +4187,9 @@
 - IT-0951: N-SAN Mobile Stand for 110" Interactive Whiteboard ES-110 — Extra-large mobile stand for interactive whiteboards and signage, made for 110" displays such as the Samsung 110UM5J Max load 130 kg VESA up to 1500 × 800 mm TV center height 1,450 mm Built-in 69 cm s
 - IT-0952: N-SAN Mantis Pro Dual Monitor Arm MTS-32 — Dual monitor arm (Mantis Pro arm), gas-spring, clamps to the desk Holds two 15"–32" (38–81 cm) monitors, 2–9 kg each VESA 75×75 / 100×100 mm Tilt +60° to −60° Swivel ±90° at the VESA head; arm joints 
 - IT-0953: Belkin Connect USB-C 6-in-1 Multiport Hub Adapter AVC008 V2 — Model AVC008fqSGY V2 6-in-1 USB-C hub for laptops Ports: HDMI, 2 × USB-A (USB 3.0), USB-C PD charging pass-through, SD card slot, Ethernet (RJ45) Bus-powered, no adapter needed Connects by USB-C Color
+- IT-0954: Komshine GX39S Optical Fiber Fusion Splicer with Cleaver — Model GX39S-K AI real-time arc calibration Single-mode / multi-mode / FTTH fiber Splice approx. 8 s, heat 18–20 s Average splice loss ≤ 0.01 dB 3.5" 800×480 LCD, 300× magnification Auto / semi-auto / 
 
-## Industrial & Tools (267 items)
+## Industrial & Tools (257 items)
 
 - MH-0027: Custom Container Office (20 ft Modular Building) — Steel container converted into an office, guard booth, break room or storage room Shown: about 6.1 m L x 3.0 m W x 2.6 m H (20 ft) Insulated walls and ceiling included, with interior finish, flooring 
 - MH-0025: Steel Mezzanine with Stairs & Guardrails (Custom) — Freestanding steel mezzanine that adds a second storage level in warehouses, mail rooms and hangars Steel deck, stairs and guardrails, powder-coated in your color Floor load around 500 kg/m² (about 10
@@ -4188,21 +4199,12 @@
 - HV-0056: Vehicle Exhaust Extraction Hose Reel System with Blower (KOREEL WGS-B Series) — Hose reel with exhaust fan that captures hot engine exhaust in hangars, maintenance bays, motor pools, training shops and labs, and vents it outside through ducting Ceiling or wall mount Site survey, 
 - HV-0005: Air conditioner refrigerant_K-410A 10kg
 - HV-0008: Argon Regulator
-- VH-0001: Battery CR123A
-- VH-0011: Battery Delkor DF 65-900
 - HW-0022: DA40 Mortar 25kg — 25kg
-- VH-0006: KIXX Engine Clean 1L
 - HV-0003: Mobile Air Conditioner (8A)
 - HV-0010: Nitrogen Controller M2 Regulator
 - MH-0009: Pallet Truck W550xL1150 max 1.5ton
-- VH-0004: SI-COAT Silicone Varnish Spray 420ml
-- VH-0015: WD-40 220ml
-- VH-0016: Super Lithium Cartridge Grease 400g — Lithium complex EP/HT grease Operating temp. -20°C to 180°C Fits standard 400g grease guns
 - TL-0075: 100MPH Duct Tape — Size: 2" x 60 yards OD Green Made in USA
 - FN-0798: 2-Step Stool — Size: Height 58.1 cm Foldable Weight Capacity 300lbs
-- VH-0069: 2-Tier Utility Hand Truck — Size: 500 x 800 x 810 mm (19.7" x 31.5" x 32") Color: Black Weight Capacity: 30kg
-- VH-0070: 2-Tier Utility Hand Truck — Size: 65 x 112 x 99 cm (25.6" x 44" x 39") Weight Capacity: 227kg
-- VH-0085: 2-Tier Utility Hand Truck — Size: 1034  435  850 mm (40.71 in W  17.13 in D  33.46 in H) Color: Black Load Capacity: 250 kg
 - TL-0163: 250V 6A Fuses 100 Pack — Size: 5 x 20 mm Pack: 100 pcs per pack
 - MH-0016: 3-Tier Utility Rolling Cart — Size: 460 x 330 x 860 mm White / Gray / Mint
 - TL-0128: 5PK Accessory BITS for DCF6202 — Size: 2.88 x 10.63 x 7.75 inches ‎DCF6202PH2-5
@@ -4230,8 +4232,6 @@
 - TL-0018: Brite Hand Pad CP A MED 7440K — Size: 6" x 9" (150 x 230 mm) Grit Type: 180
 - TL-0021: Brite Surface Conditioning Disc — Black: 4" x 13 mm #120 Grit Brown: 4" x 10 mm #180 Grit Red: 4" x 13 mm #320 Grit Green: 4" x 13 mm #400 Grit
 - CL-0199: Brushless Compact Hammer Drill + Impact Driver Combo Set — M18 FPP2A2-502P Compact Size Hammer Drill (18V) Impact Driver(18V) 2 Batteries Charger Included
-- VH-0058: Buckle Ratchet Tie Down Straps — Size: 25 mm x 5M Color: White
-- VH-0059: Buckle Ratchet Tie Down Straps — Size: 50 mm x 10M Color: Orange
 - IT-0394: Cable Ties J-450 — Size: (450 mm) Black Pack: 100 pcs per pack 18"
 - TL-0228: Carbide-tipped circular saw blade 100T — Size: T 255(10") x 100T x 25.4 x 3.0T
 - HW-0040: Caulk LC788 — Color: Brown Pack: 25 pcs per box 270ml Waterproof Outdoor Silicone Sealant
@@ -4260,9 +4260,6 @@
 - TL-0069: Cutting Wheel DW8062H — Size: 4-1/2" X .045" X 5/8"-11(3/64" x 5/8") HP Type 1
 - SF-0025: Defrost Spray — Pack: 12 pcs per pack 400ml
 - HV-0020: Dehumidifier 20L (5.28 Gal.) — Brand: Carrier 86m2 20L (5.28 Gal.) 13.78" W x 22.05" H x 10.24 D Timer KOR Type Plug 220V Only With Wheels Model# CDHC-200AYMLOYH
-- VH-0076: Delkor Vehicle Battery DF120R — 12V 120AH
-- VH-0075: Delkor Vehicle Battery DF150L — 12V 150AH
-- VH-0072: Delkor Vehicle Battery DF80L
 - TL-0282: DeWalt — Included Components DCD710 3/8" drill/driver x 1EA 12V MAX* lithium ion battery packs x 2EA Fast charger x 1EA Belt hook x 1EA Contractor bag x 1EA
 - TL-0097: Digital Level SDL-1200M — 0 90:0.05 0.1 - 90:0.1 100 Hour Use 1.1kg 2 x AAA Battery & Case Included
 - TL-0096: Digital Multi Meter Tester FLUKE-17B + ESP — Size: 183 x 91 x 49.5 mm 455g 100.0 400 CAT 600V CAT  1,000V
@@ -4284,21 +4281,12 @@
 - TL-0045: Filament Tapes 8915 — Size: 12 mm x 55M / 24 mm x 55M / 48 mm x 55M Elongation at Break: 3%
 - TL-0100: Filament Tapes 8959 — Size: 50 mm x 45M ( 2" x 150 ft )
 - TL-0046: Filament Tapes 897 — Size: 510 mm X 55M Elongation at Break: 4%
-- VH-0052: Flexible Ratchet Wrench — Size: 19 mm 9EA/ST 8 9 10 11 12 13 14 17
-- VH-0053: Flexible Ratchet Wrench — Size: 19 mm 12EA/ST 8 9 10 11 12 13 14 15 16 17 18
-- VH-0054: Flexible Ratchet Wrench — Size: 19 mm 7EA/ST 10 11 12 13 14 17
-- VH-0055: Flexible Ratchet Wrench — Size: 14 mm 4EA/ST 10 12 13
-- VH-0056: Flexible Ratchet Wrench — Size: 14 mm 5EA/ST 8 10 12 13
-- VH-0057: Flexible Stubby Foldable Ratchet Wrench — Size: 19 mm 8EA/ST 8 10 11 12 13 14 17
 - SF-0196: Folding Entrenching Shovel — Color: Black Overall length 610 mm Width 155 mm Blade length 250 mm 1,030 g Steel
 - HW-0033: General Aluminum Oxide Cut-Off Wheel — Size: 16" x 25.4 mm
 - HW-0032: General Cut-off Wheel — Size: 4" x 16 mm
 - HW-0034: Green Corps Cut-off Wheel — Size: 14" x 25.4 mm / 16" x 25.4 mm
 - TL-0011: Green Corps Flexible Grinding Disc — Size: 4" x 16 mm Grit Type: 36 / 60 / 80
 - MH-0022: Hand Cart — Size: 85.4 (W) x 47.3 (D) x 96 (H) cm Color: Black Capacity 90.6kg
-- VH-0050: Hand Cart — Small: DT1-1 : 450(W) x 750(D) x 860(H) mm Green Capacity 330lb(150kg) 4" Caster Foldable Type
-- VH-0051: Hand Cart — Size: 540(W) x 850(D) x 960(H) mm Green Capacity 180kg 5" Caster Foldable Type
-- VH-0029: High Pressure Car Wash Gun XL26W Compatible For RL26 — Size: 1/4 x 3/8 280bar 30L -80C Capable for Winterization Without Nozzles
 - TL-0185: HR1221W 12V 5.1AH — 12V Weight 1.8 Kg (3.97 lb) Operating Temperature: Nominal: 25C (77F) Discharge: -15C - 50C (5F-122F) Charge/Storage: -15C - 40C (5F – 104F)
 - TL-0161: Husqvarna Swedish Lawn Mower LB146 — Folded: 49 x 73 x 44 cm 22kg 1L Fuel Tank Gasolin Powered Cutting Wide: 46cm 3-Level Height Adjust Foldable 79dB 2900rpm
 - TL-0268: Impact Drill Set DTD157Z — Makita 18V 3,000RPM Impact Driver Cordless 3-Speed Battery and Charger Included
@@ -4329,8 +4317,6 @@
 - HW-0043: Molykote Valve Lubricant and Sealant 111 — 3.52oz. Tube Type
 - TL-0086: Multi Digital Tester FLUKE-179
 - TL-0034: Multi Tool NXT — Size: 41 x 115 x 16 mm [Non-refundable 15PCS/ST Non-exchangeable]
-- VH-0025: Multi Use Lubricant Non Aerosol Spray with Smart Straw WD-40 — 12oz(360ml)
-- VH-0034: Multi Use Lubricant Non Aerosol Spray with Smart Straw WD-40 — 15oz(450ml)
 - TL-0112: Multi-purpose Chisel Drill Bit Set with Pin Puch 860H — 11PCS/ST
 - TL-0110: Multi-purpose Drill Bit Set for Metal 29PCS — 29PCS/ST Made in German
 - TL-0056: Multipurpose Round Point Shovel HS-MS503 — Pack: 10 pcs per box A: 290 x B: 225 x L: 1,010 mm Steel Head
@@ -4386,7 +4372,6 @@
 - FN-0734: Threadlocker 243 — 50ml (1.69oz) / 250ml (8.45oz)
 - FN-0751: Threadlocker 262 — 250ml (8.45oz)
 - FN-0752: Threadlocker 495 — 20g
-- VH-0074: Tire Pressure Gauge 0-220PSI — Size: Width 70  Length 170 mm Hose Length: 300 mm Nozzle Length: 140 mm Nozzle Inner Diameter: 8
 - TL-0089: Tool Cross Soft Bag DWST83489-1 — Size: 37 x 26.5 x 26.5 cm 1.6kg 26-Pockets
 - TL-0176: Tool Kit — Size: 355 x 365 x 80 mm Please see details about contents below
 - TL-0271: Tool Kit — 1/2" Socket 1/2" Lachet T Socket Wrench Set Bit Set 6" Nipper Hammer 6" Long Nose Plier 7" Combination Plier 10" Grip Plier
@@ -4394,15 +4379,10 @@
 - TL-0009: V20 Cordless Hammer Drill Kit — 1/2" 2 Batteries and Charger Included (CMCD711C2)
 - TL-0126: VHB Double Sided Tape — Size: 50 mm x 1.5M (2" x 5ft) Rated Load: 1.2 kg (2.65lbs) 4X Strong
 - TL-0052: Vinyl Tape — Size: 48 mm x 40M Color: Beige Pack: 50 pcs per box
-- VH-0065: Vise Brake Lining Pad Chager Double Type D-896
 - HV-0028: Wall Mount Fan 16 Inches — Size: 17.5" x 7.6" 3-Level Speeds 55W 110V US Plug
 - MH-0003: Spill Containment Pallet for 2 Drums — Size: 1300 x 693 x 300 mm Load capacity: 1,500 kg
 - MH-0007: 2-Tier Square Hand Truck — Size: W440 x L340 x H1310 mm Load capacity: 150 kg
 - MH-0008: Steel Platform Push Cart 1200 x 900 mm — Load capacity: max 500 kg
-- VH-0005: Johnsen's Radiator Flush 355 ml — Cooling system cleaner
-- VH-0009: OPTIMA RedTop 34R AGM Starting Battery 12V 800 CCA (8003-251) — AGM (spiral-cell) starting battery Nominal voltage 12V Cold cranking amps (0°F / -18°C): 800 A Cranking amps (32°F / 0°C): 1,000 A Reserve capacity: 110 min Capacity (C/20): 50 Ah Internal resistance:
-- VH-0012: Pearstone 48V 17A Battery Charger FHC-4817D — For lead-acid batteries 220V input
-- VH-0014: Copper Battery Terminal — Standard type, pair
 - HV-0009: High-Temperature Flexible Duct Hose 120 mm x 4 m — Silicone-coated fiberglass up to 260°C
 - TL-0300: Waterproof Inline ATO Fuse Holder with 10A Fuse — 16AWG wire Standard ATO/ATC blade fuse 10A UL-listed fuse included Waterproof cap Model 16AWG-ATO-10A
 - MH-0029: Stackable Parts Bin NTB201 — Size: 175 x 105 x 85 mm (W x L x H) Color: Gray Open front for easy picking Stackable Plastic
@@ -4427,6 +4407,10 @@
 - TL-0302: CAS ROLL-ON Low-Profile Platform Scale (300–2,000 kg) — Low-profile floor scale with ramps for rolling carts and pallet jacks on Models: R-300, R-500, R-1000, R-1500, R-2000 (capacity in kg) Brand: CAS
 - TL-0303: A&D FJC Series Cart Scale (60 / 100 / 200 kg) — Mobile platform scale on wheels with handle and LED display Capacity: 60, 100 or 200 kg FJC-60K/100K/200K, KS models with built-in printer option Brand: A&D Korea
 - TL-0304: A&D APS Series Pallet Truck Scale — Hand pallet truck with built-in weighing scale and digital indicator Weigh while you move pallets Models: APS-T001, APS-T002 Optional calibration Brand: A&D Korea
+- TL-0323: CAS RWTi-700F / 900F Wireless Axle Load Scale (10,000–20,000 kg) — Portable wireless wheel / axle weighing pad for trucks and vehicles Models: RWTi-710F (10 t / 10 kg), RWTi-715F (15 t / 20 kg), RWTi-910F (10 t / 10 kg), RWTi-915F (15 t / 20 kg), RWTi-920F, RWTi-920F
+- TL-0324: CAS RWTi-500F Wireless Axle Load Scale (1,000–5,000 kg) — Portable wireless wheel / axle weighing pad Models: RWTi-501F (1,000 kg / 1 kg), RWTi-502F (2,000 kg / 2 kg), RWTi-505F (5,000 kg / 5 kg) Platform: 500 x 380 x 34 mm Accuracy 0.1% IP68 Zigbee wireless
+- TL-0325: CAS RWTi-200F Wireless Axle Load Scale (1,000–2,000 kg) — Portable wireless wheel weighing pad for cars and light vehicles Models: RWTi-205F (1,000 kg / 0.5 kg, 0.04%), RWTi-210F (1,000 kg / 0.5 kg, 0.05%), RWTi-220F (2,000 kg / 1 kg, 0.05%) Platform: 400 x 
+- TL-0326: CAS RWT-7000F Wireless Multi Scale Indicator with Printer (B / C Type) — Indicator for RWTi wireless axle load scales Shows each pad and total axle load Built-in thermal printer (paper Ø40 x 57 mm) 2.4" OLED Zigbee to scales, Bluetooth app USB memory, USB-C charging 26650 
 - TL-0305: Milwaukee PACKOUT Dolly 48-22-8410 — Size: 480 x 620 x 193 mm Load capacity 113 kg (250 lb) Locks onto PACKOUT boxes Swivel casters 5.0 kg Made in China
 - TL-0306: SOLO 4-Tier Rolling Tool Box STB-4C — Size: 520 x 320 x 890 mm 4-tier stackable rolling tool chest with drawers and top box Telescopic handle and wheels Made in China
 - TL-0307: SMATO Rolling Multi Tool Cabinet SM-C1014 — Size: 510 x 300 x 890 mm Rolling tool cabinet with drawers and top box Telescopic handle 18.7 kg
@@ -4437,16 +4421,101 @@
 - TL-0312: DeWALT TSTAK Dolly DWST17889 — Size: 486 x 436 x 181 mm Load capacity 100 kg Rolling base that locks onto TSTAK boxes Made in Israel
 - TL-0313: Makita Folding Trolley TR00000002 — Size: 280 x 400 x 730–1,130 mm (height adjustable) Aluminum folding hand truck for Makita cases Securing strap included Made in China
 - TL-0314: Bosch Trolley for L-BOXX 1 600 A00 1SA — Max height 1,100 mm Load capacity 125 kg Folding trolley for L-BOXX cases 7.0 kg Made in China
-- TL-0315: Multi-Purpose Folding Aluminum Ladder, 3-Step LS-3 — Model LS-3 Folds to 1,070 mm for storage A-frame (step ladder) height 1,000 mm Extends to straight ladder 2,030–3,250 mm Width 760 mm (1,130 mm extended) Weight 9.6 kg Aluminum alloy, telescoping with
-- TL-0316: Multi-Purpose Folding Aluminum Ladder, 4-Step LS-4 — Model LS-4 Folds to 1,370 mm for storage A-frame (step ladder) height 1,300 mm Extends to straight ladder 2,630–4,460 mm Width 930 mm (1,500 mm extended) Weight 11.9 kg Aluminum alloy, telescoping wit
-- TL-0317: Multi-Purpose Folding Aluminum Ladder, 5-Step LS-5 — Model LS-5 Folds to 1,670 mm for storage A-frame (step ladder) height 1,570 mm Extends to straight ladder 3,220–5,670 mm Width 1,150 mm (1,940 mm extended) Weight 14.15 kg Aluminum alloy, telescoping 
-- TL-0318: Multi-Purpose Folding Aluminum Ladder, 6-Step LS-6 — Model LS-6 Folds to 1,960 mm for storage A-frame (step ladder) height 1,880 mm Extends to straight ladder 3,810–6,880 mm Width 1,320 mm (2,290 mm extended) Weight 16.45 kg Aluminum alloy, telescoping 
+- TL-0315: Multi-Purpose Folding Aluminum Ladder, 3-Step LS-3 — Model LS-3 A-frame (step ladder) height: 1,040 mm min / 1,535 mm max H-type straight ladder (fully extended) length: 1,975 mm min / 3,180 mm max Top width 460 mm (base 485 mm) Weight approx. 9.3 kg Lo
+- TL-0316: Multi-Purpose Folding Aluminum Ladder, 4-Step LS-4 — Model LS-4 A-frame (step ladder) height: 1,340 mm min / 2,105 mm max H-type straight ladder (fully extended) length: 2,580 mm min / 4,390 mm max Top width 460 mm (base 565 mm) Weight approx. 11.3 kg L
+- TL-0317: Multi-Purpose Folding Aluminum Ladder, 5-Step LS-5 — Model LS-5 A-frame (step ladder) height: 1,640 mm min / 2,675 mm max H-type straight ladder (fully extended) length: 3,190 mm min / 5,580 mm max Top width 460 mm (base 645 mm) Weight approx. 14 kg Loa
+- TL-0318: Multi-Purpose Folding Aluminum Ladder, 6-Step LS-6 — Model LS-6 A-frame (step ladder) height: 1,940 mm min / 3,220 mm max A-frame use only — not for use as a straight (H-type) ladder Top width 460 mm (base 725 mm) Weight approx. 16.1 kg Load capacity 10
 - MH-0006: Multi Rack (Power Rack) for Strength Training — Commercial multi-function power rack Korean brand
+- TL-0321: KOREEL Auto-Rewind Air Hose Reel, RA-N Series — Spring-driven auto-rewind air hose reel for auto repair shops, industrial sites and training workshops Lightweight frame, flexible hose, easy wall or ceiling mounting (install within 2 m height) PU ho
+- TL-0322: KOREEL Stainless Steel Auto-Rewind Air Hose Reel, RA-N-SUS Series — Stainless steel spring-driven auto-rewind air hose reel with excellent corrosion, heat and chemical resistance For steel mills, power plants, food plants, industrial sites, auto repair shops and vehic
+- TL-0357: GRACO Pro Xp 85AA Electrostatic Air-Assisted Spray Gun — 85 kV electrostatic air-assisted airless spray gun High transfer efficiency for metal parts Industrial finishing
+- TL-0358: GRACO Pro Xp 85KV Electrostatic Air Spray Gun — 85 kV electrostatic air spray gun High transfer efficiency, less overspray Industrial finishing
+- TL-0359: GRACO Pro Xp60 Electrostatic Air Spray Gun — 60 kV electrostatic air spray gun For industrial metal finishing
+- TL-0360: GRACO Pro Xp40 Electrostatic Air Spray Gun — 40 kV electrostatic air spray gun Lightweight for manual finishing
+- TL-0361: GRACO Pro Xp Auto Electrostatic Air Spray Gun — Automatic electrostatic air spray gun for robots and reciprocators Production-line finishing
+- TL-0362: GRACO Pro Xs Auto AA Electrostatic Spray Gun — Automatic electrostatic air-assisted spray gun For automated coating lines
+- TL-0363: GRACO GMAX II 7900 Gas Airless Paint Sprayer — Gas engine-driven airless sprayer for large commercial and industrial jobs Sprays thick coatings and long hose lengths Wheeled cart
+- TL-0364: GRACO GMAX II 5900 Gas Airless Paint Sprayer — Gas engine-driven airless sprayer for commercial painting Wheeled cart
+- TL-0365: GRACO GMAX II 3400 Gas Airless Paint Sprayer — Gas engine-driven airless sprayer Portable for job sites without power
+- TL-0366: GRACO GH 833 Gas Hydraulic Airless Sprayer — Gas hydraulic airless sprayer for heavy coatings, block filler and elastomerics Large industrial jobs
+- TL-0367: GRACO GH 300 Gas Hydraulic Airless Sprayer — Gas hydraulic airless sprayer for heavy coatings
+- TL-0368: GRACO GH 230 Gas Hydraulic Airless Sprayer — Gas hydraulic airless sprayer for commercial coatings
+- TL-0369: GRACO Ultra Max II 1095 Electric Airless Sprayer — Electric airless paint sprayer for large commercial jobs Runs on standard power, no fumes indoors
+- TL-0370: GRACO Ultra Max II 695 Electric Airless Sprayer — Electric airless paint sprayer for commercial painting
+- TL-0371: GRACO Ultra Max II 495 PC Pro Electric Airless Sprayer — Electric airless paint sprayer ProConnect pump for quick on-site pump change
+- TL-0372: GRACO Ultra Max II 490 PC Electric Airless Sprayer — Electric airless paint sprayer ProConnect pump system
+- TL-0373: GRACO Mark V Electric Airless Sprayer — Electric airless sprayer for commercial painting and thick coatings
+- TL-0374: GRACO Mark X Electric Airless Sprayer — Electric airless sprayer for large commercial and industrial jobs
+- TL-0375: GRACO 390 PC Electric Airless Sprayer — Compact electric airless paint sprayer Portable for maintenance painting
+- TL-0376: GRACO TrueCoat Pro-X Fine Finish Handheld Sprayer — Cordless handheld airless sprayer for fine finish on doors, trim and furniture Battery operated
+
+## Motor Pool (65 items)
+
+- TL-0327: GRACO Lubrication System for Vehicle Maintenance Shops – Design & Installation — Turnkey shop lube system built with GRACO pumps, hose reels, meters and piping Oil, grease, ATF, coolant, DEF and used-oil lines to each service bay Site survey, layout design, installation and test r
+- TL-0328: GRACO AODP-T Portable Diaphragm Pump Package — Air-operated double diaphragm (AODD) pump mounted on a mobile cart Transfers oil, coolant, waste fluids and chemicals from drums or tanks Suction and discharge hose set included Package configured to 
+- TL-0329: GRACO AODP-2515 Diaphragm Pump Package with Hose Reel — Air-operated double diaphragm pump with hose reel and dispense gun on a base frame For oil, coolant, washer fluid and waste fluid transfer Wall, floor or skid installation Configured to your fluid and
+- TL-0330: GRACO Lube Equipment Package (AGP-430D) – Mobile Lube Station — Multi-fluid lube station with oil and grease pumps, hose reels and meters in one enclosure For field service, motor pools and equipment yards Configured with your choice of fluids and reel count
+- TL-0331: GRACO AOP-DT PLUS Portable Drum Oil Pump Package — Air-operated oil pump on a 200 L (55 gal) drum with wheeled cart Hose and oil dispense gun / meter included Moves oil to the vehicle in the service bay
+- TL-0332: GRACO Multi-Station Dispense Consoles & Accessories — Wall or floor console that groups oil, ATF and coolant dispense valves at each service bay Keeps hoses and meters organized Drip pans and accessories available
+- TL-0333: GRACO AGP-PT Air Grease Pump Package — Air-operated grease pump for 18–20 kg grease pails on a mobile cart High-pressure grease hose and grease gun included For heavy equipment and vehicle chassis greasing
+- TL-0334: GRACO AGP-DT PLUS Portable Grease Pump Package — Air-operated grease pump on a 200 L drum with wheeled cart High-pressure hose and grease gun included For workshops greasing large fleets
+- TL-0335: GRACO Fire-Ball 300 5:1 Air-Operated Oil Pump — 5:1 ratio air-operated piston pump for motor oil, gear oil and ATF Mounts on drum, bulk tank or wall Supplies multiple hose reels in a lube system
+- TL-0336: GRACO Fire-Ball 300 50:1 Air-Operated Grease Pump — 50:1 ratio air-operated pump for grease Mounts on drum or bulk container Supplies grease reels and dispense valves
+- TL-0337: GRACO Oil King 25 gal (95 L) Used-Oil Receiver — Mobile used-oil drain receiver, 25 gal (95 L) Large drain pan for under-vehicle draining Wheeled for easy movement and emptying
+- TL-0338: GRACO Oil Ace Used-Oil Drain — Mobile used-oil drain unit with drain funnel For vehicle oil changes on lifts and pits Wheeled tank
+- TL-0339: GP-960BS Automatic Transmission Fluid (ATF) Exchanger — Automatic transmission fluid flush and exchange machine Exchanges old ATF with new fluid at equal volume Control panel with gauges For vehicle maintenance shops
+- TL-0340: GRACO SD Series Electronic Meters — Electronic oil dispense meter gun for motor oil, gear oil and ATF Digital display of dispensed volume Durable for daily shop use
+- TL-0341: GRACO LD Series Electronic Meters – Manual and Preset — Electronic oil meter gun, manual or preset dispense Set the volume and dispense automatically For oil, ATF and antifreeze
+- TL-0342: GRACO EM6 / EM12 Electronic Oil Meters — Electronic oil meter gun Digital volume display For workshop oil dispensing Flow: Up to 45 lpm Inlet: 1/2 in or 3/4 in NPT swivel Outlet: 1/2 in NPT Fluids: Petroleum and synthetic oils (not for antif
+- TL-0343: GRACO Manually Operated Grease Guns, Accessories and Fittings — Lever and pistol-grip grease guns Couplers, extensions and grease fittings
+- TL-0344: GRACO Accu-Shot Grease Dispense Valve — Grease control valve for hose-reel grease lines Accurate shot-by-shot dispensing
+- TL-0345: GRACO Pro-Shot Grease Dispense Valve — Grease control valve with grip handle for hose-reel grease lines Built for daily shop use
+- TL-0346: GRACO XDV20 Control Valve — Fluid dispense control valve for oil and lubricant lines Heavy-duty construction Flow: Up to 20 gpm (75.7 lpm) Max working pressure: 1,500 psi (103.4 bar) Inlet: 1/2 in or 3/4 in NPT with swivel Exten
+- TL-0347: GRACO SDV15 Control Valve — Fluid dispense control valve for oil and lubricant lines Flow: Up to 15 gpm (56.8 lpm) Max working pressure: 1,500 psi (103.4 bar) Inlet: 1/2 in NPT with swivel Fluids: Oil, gear lube, antifreeze Weig
+- TL-0348: GRACO Mechanical Meters – Dispense Meters and Control Valves — Mechanical oil dispense meters with analog counter For oil, ATF and antifreeze lines
+- TL-0349: GRACO XD Hose Reels — Heavy-duty spring-driven hose reels for oil, grease, air and water Ceiling, wall or floor mounting Frame sizes: XD 40 / XD 50 (1 in or 1.5 in port) Low pressure models: Air, water, fuel, waste-oil eva
+- TL-0350: GRACO SD Series Cord & Light Reels — Spring-driven cord and work-light reels Ceiling or wall mounting for service bays
+- TL-0351: GRACO SD Series Hose Reels — Professional, durable spring-driven hose reels designed for daily use Oil, grease, air and water versions Fluids: Air, water, antifreeze, washer fluid, oil, grease Max pressure: Air/water 300 psi Oil 
+- TL-0352: GRACO 750 Series Hose Reels — Spring-driven hose reels for oil, grease, air and water Industrial service bays Application: Oil or fuel transfer (specify when ordering) Hose capacity: 1 in ID x 15 m or 3/4 in ID x 23 m Inlet / outl
+- TL-0353: GRACO 700 Series Hose Reels — Spring-driven hose reels for oil, grease, air and water Shop and plant use Max working pressure: 1,500 psi (10 MPa, 102 bar) Typical hose (oil): 1/2 in x 75 ft (12.7 mm x 22.9 m) Typical hose (transfe
+- TL-0354: GRACO Oil & Grease Hose Reels – Wall Bank Installation — Multiple oil and grease hose reels mounted in a row at each service bay Supplied by central pumps Quote per bay layout
+- TL-0355: GRACO GAD-T Portable DEF (Urea) Dispenser — Mobile diesel exhaust fluid (urea / AdBlue) dispenser with pump, hose and nozzle Tank on a wheeled base For service centers and fleet yards
+- TL-0356: GRACO Injecto-Flo Electric Lubrication Pump — Electric pump for automatic single-line lubrication of machines Delivers oil or grease to injectors at set intervals EO-3 model: 115 or 230 VAC motor direct-coupled to gear pump EO-3 reservoir: 3.6 L 
+- VH-0001: Battery CR123A
+- VH-0011: Battery Delkor DF 65-900
+- VH-0006: KIXX Engine Clean 1L
+- VH-0004: SI-COAT Silicone Varnish Spray 420ml
+- VH-0015: WD-40 220ml
+- VH-0016: Super Lithium Cartridge Grease 400g — Lithium complex EP/HT grease Operating temp. -20°C to 180°C Fits standard 400g grease guns
+- VH-0069: 2-Tier Utility Hand Truck — Size: 500 x 800 x 810 mm (19.7" x 31.5" x 32") Color: Black Weight Capacity: 30kg
+- VH-0070: 2-Tier Utility Hand Truck — Size: 65 x 112 x 99 cm (25.6" x 44" x 39") Weight Capacity: 227kg
+- VH-0085: 2-Tier Utility Hand Truck — Size: 1034  435  850 mm (40.71 in W  17.13 in D  33.46 in H) Color: Black Load Capacity: 250 kg
+- VH-0058: Buckle Ratchet Tie Down Straps — Size: 25 mm x 5M Color: White
+- VH-0059: Buckle Ratchet Tie Down Straps — Size: 50 mm x 10M Color: Orange
+- VH-0076: Delkor Vehicle Battery DF120R — 12V 120AH
+- VH-0075: Delkor Vehicle Battery DF150L — 12V 150AH
+- VH-0072: Delkor Vehicle Battery DF80L
+- VH-0052: Flexible Ratchet Wrench — Size: 19 mm 9EA/ST 8 9 10 11 12 13 14 17
+- VH-0053: Flexible Ratchet Wrench — Size: 19 mm 12EA/ST 8 9 10 11 12 13 14 15 16 17 18
+- VH-0054: Flexible Ratchet Wrench — Size: 19 mm 7EA/ST 10 11 12 13 14 17
+- VH-0055: Flexible Ratchet Wrench — Size: 14 mm 4EA/ST 10 12 13
+- VH-0056: Flexible Ratchet Wrench — Size: 14 mm 5EA/ST 8 10 12 13
+- VH-0057: Flexible Stubby Foldable Ratchet Wrench — Size: 19 mm 8EA/ST 8 10 11 12 13 14 17
+- VH-0050: Hand Cart — Small: DT1-1 : 450(W) x 750(D) x 860(H) mm Green Capacity 330lb(150kg) 4" Caster Foldable Type
+- VH-0051: Hand Cart — Size: 540(W) x 850(D) x 960(H) mm Green Capacity 180kg 5" Caster Foldable Type
+- VH-0029: High Pressure Car Wash Gun XL26W Compatible For RL26 — Size: 1/4 x 3/8 280bar 30L -80C Capable for Winterization Without Nozzles
+- VH-0025: Multi Use Lubricant Non Aerosol Spray with Smart Straw WD-40 — 12oz(360ml)
+- VH-0034: Multi Use Lubricant Non Aerosol Spray with Smart Straw WD-40 — 15oz(450ml)
+- VH-0074: Tire Pressure Gauge 0-220PSI — Size: Width 70  Length 170 mm Hose Length: 300 mm Nozzle Length: 140 mm Nozzle Inner Diameter: 8
+- VH-0065: Vise Brake Lining Pad Chager Double Type D-896
+- VH-0005: Johnsen's Radiator Flush 355 ml — Cooling system cleaner
+- VH-0009: OPTIMA RedTop 34R AGM Starting Battery 12V 800 CCA (8003-251) — AGM (spiral-cell) starting battery Nominal voltage 12V Cold cranking amps (0°F / -18°C): 800 A Cranking amps (32°F / 0°C): 1,000 A Reserve capacity: 110 min Capacity (C/20): 50 Ah Internal resistance:
+- VH-0012: Pearstone 48V 17A Battery Charger FHC-4817D — For lead-acid batteries 220V input
+- VH-0014: Copper Battery Terminal — Standard type, pair
 - VH-0093: SUNVOLT Standard 5-Passenger Electric Utility Cart with Cargo Box — 5-passenger electric utility cart with rear aluminum cargo box Two forward-facing bench rows with seat belts Cargo box 1,000 × 1,000 mm (stainless or steel frame; premium aluminum box optional) Overal
 - VH-0094: Heavy-Duty Folding Platform Hand Cart, 900 × 600 mm — Extra-large folding platform hand cart Deck 900 × 600 mm Low-noise casters Folding design for storage Color: black
 - VH-0095: GS Caltex Kixx DELO 1000 Marine Oil SAE 40, Drum — Diesel engine oil for marine and stationary (land-based) diesel engines SAE 40 TBN 12 Supplied in a steel drum Made in Korea by GS Caltex
-- TL-0321: KOREEL Auto-Rewind Air Hose Reel, RA-N Series — Spring-driven auto-rewind air hose reel for auto repair shops, industrial sites and training workshops Lightweight frame, flexible hose, easy wall or ceiling mounting (install within 2 m height) PU ho
-- TL-0322: KOREEL Stainless Steel Auto-Rewind Air Hose Reel, RA-N-SUS Series — Stainless steel spring-driven auto-rewind air hose reel with excellent corrosion, heat and chemical resistance For steel mills, power plants, food plants, industrial sites, auto repair shops and vehic
+- VH-0096: Malpyo All-Season Engine Coolant (Green), 200 L Drum — All-season engine coolant / antifreeze for cars, trucks and equipment Color: green 200 L steel drum Made in Korea
 
 ## Industrial Furniture (787 items)
 
@@ -5238,7 +5307,7 @@
 - IF-0786: DIY Tool Hanging Stand YTHP-NS3P — Size (W×D×H): 910×450×1620 mm Type: stationary Made in Korea by TJEN (Taejin ENG)
 - IF-0787: DIY Cabinet YTC750 — Size (W×D×H): 750×400×1200 mm Shelves: 2 Made in Korea by TJEN (Taejin ENG)
 
-## Medical & Water Testing (25 items)
+## Medical & Water Testing (29 items)
 
 - MD-0009: Alcohol swab 3x3.5cm 100 sheets/BX
 - MD-0008: Ice pack large 16x23 36ea
@@ -5253,6 +5322,10 @@
 - LB-0018: Taylor R-0007-C Standard Thiosulfate Reagent #7 2 oz — Pool & spa water test reagent
 - LB-0019: Taylor R-0008-C Total Alkalinity Indicator 2 oz — Pool & spa water test reagent
 - LB-0020: Taylor R-0009-C Sulfuric Acid .12N 2 oz — Pool & spa water test reagent
+- LB-0021: Hach DR300 Pocket Colorimeter (Single Parameter) — Handheld single-parameter water test meter Choose the parameter: free + total chlorine (DPD, 0.02–2.00 / 0.1–8.0 mg/L or 0.05–4.00 / 0.1–10.0 mg/L), chlorine dioxide, monochloramine / free ammonia, oz
+- LB-0022: Hach DPD Free Chlorine Reagent Powder Pillows, 10 mL, pk/1000 (2105528) — For free chlorine testing by the DPD method (Hach Method 8021, USEPA accepted for drinking water and wastewater) Range 0.02–2.00 mg/L Cl2 10 mL sample size Pack of 1,000 powder pillows Boric acid free
+- LB-0023: Hach DPD Total Chlorine Reagent Powder Pillows, 10 mL, pk/1000 (2105628) — For total chlorine testing by the DPD method Range 0.02–2.00 mg/L Cl2 10 mL sample size Pack of 1,000 powder pillows Boric acid free Use with Hach colorimeters such as the DR300 (LB-0021)
+- LB-0024: Hach Phenol Red Indicator Solution, Spec. Grade, 50 mL (2657512) — Colorimetric pH indicator, changes from yellow to red as the sample becomes more alkaline Hach Method 10076 for neutral and slightly alkaline water, pH 6.5–8.5 Chlorine up to 6 mg/L does not interfere
 - MD-0001: Sterile Saline Solution 225 ml × 10 Bags (NEDION) — Sterile physiological saline (0.9% NaCl) 225 ml × 10 bags per box
 - MD-0002: Sterile Gauze Pads 2 × 2 in, Y-Cut, 30 Pieces — Sterile gauze 2 × 2 in (4.5 × 4.5 cm), 8-ply, Y-cut included 30 pieces per box Made in Korea
 - MD-0003: Sterile Gauze Pads 4 × 4 in, Y-Type, 30 Packs — Sterile gauze 4 × 4 in (10 × 10 cm), 2 sheets per pack 30 packs per box Made in Korea
