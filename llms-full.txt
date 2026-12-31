@@ -4449,7 +4449,7 @@
 - TL-0375: GRACO 390 PC Electric Airless Sprayer — Compact electric airless paint sprayer Portable for maintenance painting
 - TL-0376: GRACO TrueCoat Pro-X Fine Finish Handheld Sprayer — Cordless handheld airless sprayer for fine finish on doors, trim and furniture Battery operated
 
-## Motor Pool (75 items)
+## Motor Pool (77 items)
 
 - TL-0327: GRACO Lubrication System for Vehicle Maintenance Shops – Design & Installation — Turnkey shop lube system built with GRACO pumps, hose reels, meters and piping Oil, grease, ATF, coolant, DEF and used-oil lines to each service bay Site survey, layout design, installation and test r
 - TL-0328: GRACO AODP-T Portable Diaphragm Pump Package — Air-operated double diaphragm (AODD) pump mounted on a mobile cart Transfers oil, coolant, waste fluids and chemicals from drums or tanks Suction and discharge hose set included Package configured to 
@@ -4526,6 +4526,8 @@
 - VH-0094: Heavy-Duty Folding Platform Hand Cart, 900 × 600 mm — Extra-large folding platform hand cart Deck 900 × 600 mm Low-noise casters Folding design for storage Color: black
 - VH-0095: GS Caltex Kixx DELO 1000 Marine Oil SAE 40, Drum — Diesel engine oil for marine and stationary (land-based) diesel engines SAE 40 TBN 12 Supplied in a steel drum Made in Korea by GS Caltex
 - VH-0096: Malpyo All-Season Engine Coolant (Green), 200 L Drum — All-season engine coolant / antifreeze for cars, trucks and equipment Color: green 200 L steel drum Made in Korea
+- VH-0098: GS Caltex Kixx HDL 15W-40 Diesel Engine Oil, 20 L Pail — Heavy-duty diesel engine oil for trucks, buses and construction equipment with turbocharger or EGR SAE 15W-40 Meets API CI-4/SL, ACEA E7, MB 228.3, MAN 3275, Volvo VDS-3, Mack EO-M Plus, Cummins CES 2
+- VH-0002: GS Caltex Kixx HDL 15W-40 Diesel Engine Oil, 200 L Drum — Heavy-duty diesel engine oil for trucks, buses and construction equipment with turbocharger or EGR SAE 15W-40 Meets API CI-4/SL, ACEA E7, MB 228.3, MAN 3275, Volvo VDS-3, Mack EO-M Plus, Cummins CES 2
 
 ## Industrial Furniture (787 items)
 
